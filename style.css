@@ -1,0 +1,100 @@
+/* 1. Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #0f172a; /* Dark Slate */
+    color: #f8fafc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: #1e293b;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 450px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #38bdf8; /* Sky Blue */
+}
+
+/* 2. Input Section */
+.input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 1.5rem;
+}
+
+input {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #334155;
+    background: #0f172a;
+    color: white;
+}
+
+button {
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    background: #38bdf8;
+    color: #0f172a;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #7dd3fc;
+}
+
+/* 3. List Styling */
+ul {
+    list-style: none;
+    margin-bottom: 1.5rem;
+}
+
+li {
+    background: #334155;
+    margin-bottom: 8px;
+    padding: 12px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* 4. REQUIREMENT: Visual Update for Purchased Items */
+li.purchased {
+    text-decoration: line-through;
+    opacity: 0.5;
+    background: #1e293b;
+    border-left: 4px solid #10b981; /* Success Green */
+}
+
+/* 5. Footer & Total */
+.total {
+    border-top: 1px solid #334155;
+    padding-top: 1rem;
+    text-align: right;
+    margin-bottom: 1rem;
+}
+
+#clearBtn {
+    width: 100%;
+    background: #ef4444; /* Danger Red */
+    color: white;
+}
