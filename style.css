@@ -46,15 +46,27 @@ input {
     color: white;
 }
 
+/* make buttons look more basic */
+/* make buttons look more basic */
 button {
-    padding: 12px;
-    border-radius: 6px;
+    padding: 8px 12px;
+    border-radius: 4px;
     border: none;
     background: #38bdf8;
     color: #0f172a;
     font-weight: bold;
     cursor: pointer;
-    transition: 0.3s;
+}
+
+/* simpler list items */
+li {
+    background: #334155;
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 button:hover {
